@@ -20,8 +20,8 @@ small{display:block;color:var(--dim);font-size:12px;font-weight:400;line-height:
 .hero{position:relative;isolation:isolate;overflow:hidden;min-height:100px;border:1px solid #354148;border-radius:10px;background:#20282e;box-shadow:none;display:flex;align-items:center;padding:20px 24px}
 .hero::before{display:none}
 .hero::after{content:"";position:absolute;left:24px;bottom:0;width:58px;height:2px;background:#6c8c88;border-radius:2px}
-.hero svg{position:absolute;right:5%;top:50%;transform:translateY(-50%) rotate(-12deg);height:170px;width:204px;opacity:.10;pointer-events:none;z-index:-1}
-.title{position:relative;max-width:90%}
+.hero svg{position:absolute;right:24px;top:50%;transform:translateY(-50%);height:101px;width:122px;opacity:.66;pointer-events:none;z-index:0}
+.title{position:relative;z-index:1;max-width:90%}
 .title h1{font-size:clamp(22px,3.8vw,29px);font-weight:750;letter-spacing:-.05em;color:#dce2e5;line-height:1.25;margin:0 0 9px}
 .title p{color:#a3b0b8;font-size:11px;font-weight:650;letter-spacing:.20em}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
@@ -90,7 +90,7 @@ tr.soon input:not(:checked){outline:2px solid var(--warn);outline-offset:-2px;bo
 @media(max-width:720px){
  main{padding:16px max(13px,env(safe-area-inset-right,0px)) 30px max(13px,env(safe-area-inset-left,0px))}
  .hero{min-height:86px;border-radius:9px;padding:16px 18px}.hero::after{left:20px}
- .hero svg{height:135px;width:162px;right:0}.title{max-width:100%}
+ .hero svg{height:82px;width:99px;right:12px;opacity:.52}.title{max-width:100%}
  .stats{gap:9px;margin:12px 0}.stat{padding:11px;border-radius:8px}.stat b{font-size:13px}.stat span{font-size:21px}.stat small{font-size:11px}.bar{margin:9px 0 8px;height:7px}
  .info-grid{grid-template-columns:1fr;gap:10px}.notice,.sync-panel{padding:13px 14px;border-radius:9px}
  h2{font-size:17px;margin-top:23px;margin-bottom:10px}
@@ -100,13 +100,13 @@ tr.soon input:not(:checked){outline:2px solid var(--warn);outline-offset:-2px;bo
  label.row{min-height:54px;padding:9px 10px}label.row b{font-size:14px}
  button{min-height:42px}.sync-panel textarea{font-size:16px}small{font-size:11px}
 }
-@media(max-width:360px){.stat{padding:10px 9px}.stat span{font-size:19px}.title h1{font-size:22px}}
+@media(max-width:360px){.hero svg{height:76px;width:92px;right:6px;opacity:.45}.stat{padding:10px 9px}.stat span{font-size:19px}.title h1{font-size:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 <main>
 <header class="hero">
 <svg viewBox="-90 -75 180 150" aria-hidden="true">
-<g fill="none" stroke="#9ab0b7" stroke-width=".8"><circle r="62"/><circle r="46" opacity=".5"/><path d="M0.0 -62.0L0.0 -70.0M9.7 -61.2L10.3 -65.2M19.2 -59.0L20.4 -62.8M28.1 -55.2L30.0 -58.8M36.4 -50.2L38.8 -53.4M43.8 -43.8L49.5 -49.5M50.2 -36.4L53.4 -38.8M55.2 -28.1L58.8 -30.0M59.0 -19.2L62.8 -20.4M61.2 -9.7L65.2 -10.3M62.0 -0.0L70.0 -0.0M61.2 9.7L65.2 10.3M59.0 19.2L62.8 20.4M55.2 28.1L58.8 30.0M50.2 36.4L53.4 38.8M43.8 43.8L49.5 49.5M36.4 50.2L38.8 53.4M28.1 55.2L30.0 58.8M19.2 59.0L20.4 62.8M9.7 61.2L10.3 65.2M0.0 62.0L0.0 70.0M-9.7 61.2L-10.3 65.2M-19.2 59.0L-20.4 62.8M-28.1 55.2L-30.0 58.8M-36.4 50.2L-38.8 53.4M-43.8 43.8L-49.5 49.5M-50.2 36.4L-53.4 38.8M-55.2 28.1L-58.8 30.0M-59.0 19.2L-62.8 20.4M-61.2 9.7L-65.2 10.3M-62.0 0.0L-70.0 0.0M-61.2 -9.7L-65.2 -10.3M-59.0 -19.2L-62.8 -20.4M-55.2 -28.1L-58.8 -30.0M-50.2 -36.4L-53.4 -38.8M-43.8 -43.8L-49.5 -49.5M-36.4 -50.2L-38.8 -53.4M-28.1 -55.2L-30.0 -58.8M-19.2 -59.0L-20.4 -62.8M-9.7 -61.2L-10.3 -65.2"/><path d="M24.0 -24.0 L8.0 -0.0 L24.0 24.0 L0.0 8.0 L-24.0 24.0 L-8.0 0.0 L-24.0 -24.0 L-0.0 -8.0Z" opacity=".6"/><path d="M0.0 -56.0 L6.4 -6.4 L56.0 -0.0 L6.4 6.4 L0.0 56.0 L-6.4 6.4 L-56.0 0.0 L-6.4 -6.4Z"/></g>
+<g fill="none" stroke="#9ab0b7" stroke-width="1.25"><circle r="62"/><circle r="46" opacity=".5"/><path d="M0.0 -62.0L0.0 -70.0M9.7 -61.2L10.3 -65.2M19.2 -59.0L20.4 -62.8M28.1 -55.2L30.0 -58.8M36.4 -50.2L38.8 -53.4M43.8 -43.8L49.5 -49.5M50.2 -36.4L53.4 -38.8M55.2 -28.1L58.8 -30.0M59.0 -19.2L62.8 -20.4M61.2 -9.7L65.2 -10.3M62.0 -0.0L70.0 -0.0M61.2 9.7L65.2 10.3M59.0 19.2L62.8 20.4M55.2 28.1L58.8 30.0M50.2 36.4L53.4 38.8M43.8 43.8L49.5 49.5M36.4 50.2L38.8 53.4M28.1 55.2L30.0 58.8M19.2 59.0L20.4 62.8M9.7 61.2L10.3 65.2M0.0 62.0L0.0 70.0M-9.7 61.2L-10.3 65.2M-19.2 59.0L-20.4 62.8M-28.1 55.2L-30.0 58.8M-36.4 50.2L-38.8 53.4M-43.8 43.8L-49.5 49.5M-50.2 36.4L-53.4 38.8M-55.2 28.1L-58.8 30.0M-59.0 19.2L-62.8 20.4M-61.2 9.7L-65.2 10.3M-62.0 0.0L-70.0 0.0M-61.2 -9.7L-65.2 -10.3M-59.0 -19.2L-62.8 -20.4M-55.2 -28.1L-58.8 -30.0M-50.2 -36.4L-53.4 -38.8M-43.8 -43.8L-49.5 -49.5M-36.4 -50.2L-38.8 -53.4M-28.1 -55.2L-30.0 -58.8M-19.2 -59.0L-20.4 -62.8M-9.7 -61.2L-10.3 -65.2"/><path d="M24.0 -24.0 L8.0 -0.0 L24.0 24.0 L0.0 8.0 L-24.0 24.0 L-8.0 0.0 L-24.0 -24.0 L-0.0 -8.0Z" opacity=".6"/><path d="M0.0 -56.0 L6.4 -6.4 L56.0 -0.0 L6.4 6.4 L0.0 56.0 L-6.4 6.4 L-56.0 0.0 L-6.4 -6.4Z"/></g>
 <circle r="3" fill="#9ab0b7"/>
 </svg>
 <div class="title"><h1>로아 숙제 체크리스트</h1><p>DAILY &amp; WEEKLY</p></div>
